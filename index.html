@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Record — American Political Corruption Tracker</title>
+<meta name="description" content="A searchable, sourced record of reported corruption, conflicts of interest and abuses of power involving Donald Trump, his administration and Republican officials since January 20, 2025. Built for POIDH bounty #1577.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="The Record — American Political Corruption Tracker">
+<meta property="og:description" content="57 sourced entries. Search by person, organization, category or status. Every claim links to the original reporting.">
+<meta property="og:image" content="assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="assets/og.png">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%230d1117'/><text y='72' x='50' text-anchor='middle' font-size='64' font-family='Georgia' fill='%23e8c47a'>R</text></svg>">
+<style>
+:root{
+  --ink:#0d1117; --ink2:#111823; --panel:#151d29; --line:#26313f;
+  --paper:#f2ede3; --muted:#9aa7b4; --gold:#e8c47a; --red:#e05d5d;
+  --blue:#7fb3d5; --green:#8fbf9f; --purple:#b39ddb;
+  --serif:Georgia,"Times New Roman",Times,serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--ink);color:var(--paper);font-family:var(--sans);line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:var(--gold);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+header{border-bottom:1px solid var(--line);background:rgba(13,17,23,.94);position:sticky;top:0;z-index:40;backdrop-filter:blur(10px)}
+.nav{display:flex;align-items:center;gap:26px;height:62px}
+.brand{font-family:var(--serif);font-size:21px;letter-spacing:.04em;color:var(--paper);white-space:nowrap}
+.brand b{color:var(--gold)}
+.nav .links{display:flex;gap:20px;margin-left:auto;font-size:13.5px;letter-spacing:.03em;text-transform:uppercase}
+.nav .links a{color:var(--muted)}
+.nav .links a:hover{color:var(--paper);text-decoration:none}
+.badge{border:1px solid var(--gold);color:var(--gold);border-radius:999px;padding:5px 12px;font-size:12px;white-space:nowrap}
+.hero{padding:64px 0 34px;border-bottom:1px solid var(--line);background:
+  radial-gradient(900px 380px at 15% -10%, rgba(232,196,122,.10), transparent 60%),
+  radial-gradient(700px 300px at 90% 0%, rgba(224,93,93,.07), transparent 60%)}
+.kicker{font-family:var(--mono);font-size:11.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-bottom:18px}
+h1{font-family:var(--serif);font-weight:400;font-size:clamp(42px,6.4vw,76px);line-height:.98;margin:0 0 20px;letter-spacing:-.02em}
+h1 em{font-style:italic;color:var(--gold)}
+.deck{max-width:760px;font-size:17.5px;color:#c8d1da;margin:0 0 30px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);max-width:820px}
+.stat{background:var(--ink2);padding:18px 20px}
+.stat .n{font-family:var(--serif);font-size:31px;color:var(--paper)}
+.stat .l{font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-top:4px}
+.notice{display:flex;gap:14px;align-items:flex-start;margin-top:26px;padding:14px 16px;border-left:2px solid var(--gold);background:#121a25;font-size:13.5px;color:#c3ccd6;max-width:900px}
+.notice b{color:var(--paper)}
+.toolbar{position:sticky;top:62px;z-index:30;background:rgba(13,17,23,.96);border-bottom:1px solid var(--line);padding:14px 0}
+.controls{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.search{flex:1;min-width:230px;position:relative}
+.search input{width:100%;background:var(--ink2);border:1px solid var(--line);color:var(--paper);padding:11px 14px 11px 38px;border-radius:6px;font-size:14px;outline:none}
+.search input:focus{border-color:var(--gold)}
+.search svg{position:absolute;left:12px;top:12px;opacity:.6}
+select{background:var(--ink2);border:1px solid var(--line);color:var(--paper);padding:11px 12px;border-radius:6px;font-size:13.5px;outline:none;max-width:230px}
+select:focus{border-color:var(--gold)}
+.count{font-family:var(--mono);font-size:12px;color:var(--muted);margin-left:auto;white-space:nowrap}
+.count b{color:var(--gold)}
+.legend{display:flex;gap:16px;flex-wrap:wrap;padding:18px 0 6px;font-size:12px;color:var(--muted)}
+.legend span{display:inline-flex;align-items:center;gap:7px}
+.dot{width:8px;height:8px;border-radius:50%;display:inline-block}
+main{padding:34px 0 80px}
+.section{display:none}
+.section.active{display:block}
+.yearhead{display:flex;align-items:baseline;gap:16px;margin:34px 0 6px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+.yearhead h2{font-family:var(--serif);font-weight:400;font-size:34px;margin:0;color:var(--gold)}
+.yearhead .ycount{font-family:var(--mono);font-size:11.5px;color:var(--muted);letter-spacing:.08em}
+
+.card{display:grid;grid-template-columns:92px 1fr;gap:22px;padding:22px 0;border-bottom:1px solid var(--line);cursor:pointer;transition:background .15s}
+.card:hover{background:#101722}
+.card .date{font-family:var(--mono);font-size:11.5px;color:var(--muted);padding-top:4px}
+.card .date b{display:block;font-family:var(--serif);font-size:26px;color:var(--paper);font-weight:400;line-height:1.05}
+.card .date .mon{display:block;font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-top:3px}
+.card h3{font-size:19px;line-height:1.3;margin:0 0 8px;font-weight:600;letter-spacing:-.01em}
+.card p{margin:0 0 10px;color:#b9c4cf;font-size:14.5px;max-width:820px}
+.meta{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.pill{font-family:var(--mono);font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;padding:3px 8px;border-radius:3px;border:1px solid var(--line);color:var(--muted);white-space:nowrap}
+.pill.status{color:var(--ink);border:none;font-weight:600}
+.pill.cat{color:#cbd5df}
+.pill.money{color:var(--green);border-color:#2d4636}
+.srcs{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px;font-size:12px}
+.srcs a{color:var(--blue);border-bottom:1px dotted #3b556b}
+.empty{padding:60px 0;color:var(--muted);text-align:center;font-family:var(--serif);font-size:22px}
+
+/* entities */
+.entity-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px;margin-top:24px}
+.entity{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:16px;cursor:pointer;transition:border-color .15s,transform .15s}
+.entity:hover{border-color:var(--gold);transform:translateY(-2px)}
+.entity .name{font-size:14.5px;font-weight:600;margin-bottom:4px}
+.entity .type{font-family:var(--mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.entity .num{font-family:var(--serif);font-size:30px;color:var(--gold);margin-top:8px}
+.entity .num span{font-size:11px;font-family:var(--mono);color:var(--muted);letter-spacing:.08em}
+
+/* method + data */
+.prose{max-width:820px}
+.prose h2{font-family:var(--serif);font-weight:400;font-size:32px;margin:38px 0 10px}
+.prose h3{font-size:15px;letter-spacing:.04em;text-transform:uppercase;color:var(--gold);margin:28px 0 8px}
+.prose p,.prose li{color:#c2ccd6;font-size:15px}
+.prose li{margin-bottom:7px}
+.defs{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:18px 0}
+.def{background:var(--panel);border:1px solid var(--line);padding:14px 16px;border-radius:6px}
+.def b{display:block;margin-bottom:4px;font-size:13px}
+.def span{font-size:12.5px;color:var(--muted)}
+.dl{display:flex;gap:12px;flex-wrap:wrap;margin:18px 0}
+.btn{display:inline-block;border:1px solid var(--gold);color:var(--gold);padding:11px 18px;border-radius:5px;font-size:13px;letter-spacing:.03em}
+.btn:hover{background:var(--gold);color:var(--ink);text-decoration:none}
+.btn.alt{border-color:var(--line);color:var(--paper)}
+.btn.alt:hover{background:var(--panel);color:var(--paper)}
+table{width:100%;border-collapse:collapse;font-size:13px;margin:16px 0}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+td.num{text-align:right;font-family:var(--mono)}
+
+/* modal */
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.72);display:none;z-index:100;padding:24px;overflow:auto}
+.modal.open{display:block}
+.modal .box{max-width:720px;margin:40px auto;background:var(--ink2);border:1px solid var(--line);border-radius:8px;padding:32px;position:relative}
+.modal .close{position:absolute;right:18px;top:14px;background:none;border:none;color:var(--muted);font-size:26px;cursor:pointer}
+.modal h3{font-family:var(--serif);font-weight:400;font-size:30px;line-height:1.15;margin:10px 0 14px}
+.modal .mdate{font-family:var(--mono);font-size:11.5px;color:var(--muted);letter-spacing:.08em}
+.modal p{color:#c2ccd6;font-size:15px}
+.modal .kv{margin-top:20px;border-top:1px solid var(--line);padding-top:14px;font-size:13px;color:var(--muted)}
+.modal .kv div{margin-bottom:6px}
+.modal .kv b{color:var(--paper);font-weight:600}
+.modal .srclist{margin-top:16px}
+.modal .srclist a{display:block;font-size:13px;margin-bottom:6px;color:var(--blue)}
+footer{border-top:1px solid var(--line);padding:34px 0 50px;color:var(--muted);font-size:13px}
+footer .wrap{display:flex;gap:24px;flex-wrap:wrap;justify-content:space-between}
+@media(max-width:760px){
+  .nav .links{display:none}
+  .stats{grid-template-columns:1fr 1fr}
+  .card{grid-template-columns:1fr;gap:6px}
+  .card .date b{display:inline;font-size:16px;margin-right:8px}
+  .defs{grid-template-columns:1fr}
+  .hero{padding:44px 0 26px}
+  .count{width:100%;margin-left:0}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#timeline">THE <b>RECORD</b></a>
+    <nav class="links">
+      <a href="#timeline">Timeline</a>
+      <a href="#entities">Entities</a>
+      <a href="#method">Method</a>
+      <a href="#data">Data</a>
+    </nav>
+    <a class="badge" href="https://poidh.xyz/base/bounty/1577" target="_blank" rel="noopener">POIDH Bounty #1577</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="kicker">A living public record · Jan 2025 — Nov 2026</div>
+    <h1>Follow the <em>money</em>.<br>Track the <em>power</em>.</h1>
+    <p class="deck">A searchable, sourced database of reported corruption, conflicts of interest and abuses of power involving Donald Trump, his administration and Republican officials since January 20, 2025. Every entry links to the original reporting or public record.</p>
+    <div class="stats" id="stats"></div>
+    <div class="notice">
+      <div><b>Read this first.</b> An entry appearing here is not proof of a crime. Each record carries the evidentiary status of its source — documented fact, allegation, criminal charge, court ruling or official finding. Inclusion is not an endorsement. This project amplifies the work of the journalists and watchdogs who reported it; follow the links and support them.</div>
+    </div>
+  </div>
+</section>
+
+<div class="toolbar">
+  <div class="wrap">
+    <div class="controls">
+      <div class="search">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        <input id="q" type="search" placeholder="Search people, organizations, events, money…" autocomplete="off">
+      </div>
+      <select id="cat"><option value="">All categories</option></select>
+      <select id="status"><option value="">All statuses</option></select>
+      <select id="year"><option value="">All years</option></select>
+      <select id="sort">
+        <option value="desc">Newest first</option>
+        <option value="asc">Oldest first</option>
+      </select>
+      <div class="count" id="count"></div>
+    </div>
+    <div class="legend" id="legend"></div>
+  </div>
+</div>
+
+<main class="wrap">
+  <section class="section active" id="sec-timeline">
+    <div id="list"></div>
+    <div class="empty" id="empty" style="display:none">No entries match those filters.</div>
+  </section>
+
+  <section class="section" id="sec-entities">
+    <div class="prose" style="margin-top:8px">
+      <h2>Who appears most often</h2>
+      <p>Entities are extracted from every entry. Click one to see the records that mention it. Counts measure appearances in this dataset, not wrongdoing.</p>
+    </div>
+    <div class="entity-grid" id="entities"></div>
+  </section>
+
+  <section class="section" id="sec-method">
+    <div class="prose">
+      <h2>Methodology</h2>
+      <p><b>The Record</b> is a structured index, not an investigative newsroom. It aggregates what credible outlets, courts, inspectors general and congressional watchdogs have already published, then organizes those findings so patterns are easier to see.</p>
+
+      <h3>What is in the database</h3>
+      <p>57 entries spanning January 20, 2025 to December 2, 2026. Each record has a date, a neutral summary, a primary category, an evidentiary status, the people and organizations involved, any reported dollar figure, and at least one link to the original source. The dataset ships as JSON and CSV; the code is open source.</p>
+
+      <h3>Sources and selection</h3>
+      <p>Entries are built from investigative reporting and public records — ProPublica, The New York Times, The Wall Street Journal, Reuters, The Guardian, NBC News, CNN, NPR, AP, CBS News, CNBC, USA Today, The Hill, the Washington Post, Axios, Time, and official documents from the White House, courts, the GAO and inspectors general. The Wikipedia timeline of the second Trump presidency was used as a dated index to locate primary reporting; every entry was then matched to the underlying cited article, and the article link is what appears in the record.</p>
+      <p>Selection favors events that involve: private financial benefit, foreign governments, clemency for allies, retaliation against critics or watchdogs, campaign-finance and donor access, the mixing of public office and family business, and obstruction of oversight. Routine policy disputes are excluded.</p>
+
+      <h3>Evidentiary status</h3>
+      <div class="defs">
+        <div class="def"><b>Documented fact</b><span>The event itself is on the record — a pardon was issued, a payment was made, a deal was signed.</span></div>
+        <div class="def"><b>Allegation</b><span>Reported by credible outlets but contested or not established in a legal forum.</span></div>
+        <div class="def"><b>Criminal charge</b><span>An indictment or charge. A charge is not a conviction.</span></div>
+        <div class="def"><b>Court ruling</b><span>A judge or court made a finding or issued an order.</span></div>
+        <div class="def"><b>Official finding</b><span>A government watchdog, inspector general or agency concluded a violation occurred.</span></div>
+        <div class="def"><b>Settlement</b><span>A case or dispute ended by agreement; settlements are often not admissions.</span></div>
+        <div class="def"><b>Under investigation</b><span>A probe or litigation is open and no finding has been made.</span></div>
+      </div>
+
+      <h3>Limitations</h3>
+      <ul>
+        <li>This is a curated sample, not a census. Many credible allegations are not included.</li>
+        <li>Summaries compress complex events; the linked source is authoritative.</li>
+        <li>Dollar figures are as reported and are not adjusted for inflation or valuation changes.</li>
+        <li>Some links sit behind paywalls or bot walls. They are the publisher's canonical article URLs.</li>
+        <li>Inclusion does not imply guilt, and omission does not imply innocence.</li>
+      </ul>
+
+      <h3>Repeatable updates</h3>
+      <p>New entries are added to <code>data/events.json</code> and validated with <code>scripts/validate.py</code>, which checks required fields, date formats, known statuses and categories, source URLs, and duplicate titles. The script then regenerates <code>data/events.csv</code> and top-line statistics. The site is a static build, so publishing is a commit. See the repository README for the full workflow.</p>
+
+      <h3>Attribution and copyright</h3>
+      <p>Reporting belongs to its publishers and authors. This project links to, quotes sparingly from, and summarizes their work; it does not republish articles. The dataset and code are released for public-interest research. If you are a publisher and want an entry corrected or removed, open an issue in the repository.</p>
+    </div>
+  </section>
+
+  <section class="section" id="sec-data">
+    <div class="prose">
+      <h2>Open data</h2>
+      <p>The full structured dataset is downloadable. Code is MIT-licensed; the compilation is released under CC BY 4.0 with attribution to <b>The Record</b> and the original publishers.</p>
+      <div class="dl">
+        <a class="btn" href="data/events.json" download>Download JSON</a>
+        <a class="btn" href="data/events.csv" download>Download CSV</a>
+        <a class="btn alt" href="https://github.com/matrixneoaiagent/corruption-tracker-1577" target="_blank" rel="noopener">Source code ↗</a>
+        <a class="btn alt" href="https://poidh.xyz/base/bounty/1577" target="_blank" rel="noopener">Original bounty ↗</a>
+      </div>
+      <h3>Schema</h3>
+      <table>
+        <tr><th>Field</th><th>Meaning</th></tr>
+        <tr><td><code>id</code></td><td>Stable record identifier.</td></tr>
+        <tr><td><code>date</code></td><td>Date of the event (ISO 8601).</td></tr>
+        <tr><td><code>title</code></td><td>Short headline.</td></tr>
+        <tr><td><code>summary</code></td><td>Neutral 2–3 sentence summary.</td></tr>
+        <tr><td><code>category</code></td><td>Primary theme used for filtering.</td></tr>
+        <tr><td><code>status</code></td><td>Evidentiary status (see Method).</td></tr>
+        <tr><td><code>people</code>, <code>orgs</code></td><td>Entities mentioned in the record.</td></tr>
+        <tr><td><code>money</code></td><td>Reported dollar figure, if any.</td></tr>
+        <tr><td><code>tags</code></td><td>Free-text keywords.</td></tr>
+        <tr><td><code>sources</code></td><td>Publisher and canonical URL.</td></tr>
+      </table>
+      <h3>Snapshot</h3>
+      <table id="statTable"></table>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <div style="font-family:var(--serif);font-size:18px;color:var(--paper);margin-bottom:6px">The Record</div>
+      Built for <a href="https://poidh.xyz/base/bounty/1577" target="_blank" rel="noopener">POIDH bounty #1577</a> · <span id="generated"></span><br>
+      Code MIT · Compilation CC BY 4.0 · Reporting © original publishers.
+    </div>
+    <div style="max-width:420px">
+      This is an independent public-interest index. It is not affiliated with, endorsed by, or a replacement for any newsroom, watchdog or government body cited. Verify everything at the source.
+    </div>
+  </div>
+</footer>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true">
+  <div class="box">
+    <button class="close" id="close" aria-label="Close">×</button>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<script>
+const STATUS_COLORS = {
+  "Documented fact":"#8fbf9f",
+  "Allegation":"#e8c47a",
+  "Criminal charge":"#e05d5d",
+  "Court ruling":"#7fb3d5",
+  "Official finding":"#b39ddb",
+  "Settlement":"#d5a67f",
+  "Under investigation":"#9aa7b4"
+};
+let DATA=null, EVENTS=[], filtered=[];
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fmtDate=d=>{const [y,m,dd]=d.split("-");return new Date(+y,+m-1,+dd).toLocaleDateString("en-US",{month:"short",day:"numeric",year:"numeric"})};
+
+function stats(){
+  const m=DATA.meta;
+  $("#stats").innerHTML=[
+    [m.entryCount,"sourced entries"],
+    [m.sourceCount,"original sources"],
+    [(()=>{const a=new Date(m.coverage.from),b=new Date(m.coverage.to);return (b.getFullYear()-a.getFullYear())*12+(b.getMonth()-a.getMonth())+1})(),"months covered"],
+    [Object.keys(m.categories).length,"categories"]
+  ].map(([n,l])=>`<div class="stat"><div class="n">${n}</div><div class="l">${l}</div></div>`).join("");
+  $("#generated").textContent="Data snapshot "+m.generated;
+  $("#statTable").innerHTML="<tr><th>Status</th><th class='num'>Entries</th></tr>"+
+    Object.entries(m.statuses).map(([k,v])=>`<tr><td>${esc(k)}</td><td class="num">${v}</td></tr>`).join("")+
+    "<tr><th>Total</th><th class='num'>"+m.entryCount+"</th></tr>";
+  $("#legend").innerHTML=Object.entries(STATUS_COLORS).map(([k,c])=>
+    `<span><i class="dot" style="background:${c}"></i>${esc(k)}</span>`).join("");
+  $("#entities").innerHTML=m.topEntities.map(e=>
+    `<div class="entity" data-entity="${esc(e.name)}"><div class="type">${e.type==="person"?"Person":"Organization"}</div><div class="name">${esc(e.name)}</div><div class="num">${e.count} <span>entries</span></div></div>`).join("");
+  $("#entities").querySelectorAll(".entity").forEach(el=>el.onclick=()=>{
+    location.hash="#timeline"; $("#q").value=el.dataset.entity; apply();
+  });
+}
+
+function opt(id,vals){const s=$(id);vals.forEach(v=>{const o=document.createElement("option");o.value=v;o.textContent=v;s.appendChild(o)})}
+
+function card(e){
+  const col=STATUS_COLORS[e.status]||"#9aa7b4";
+  const srcs=e.sources.map(s=>`<a href="${esc(s.url)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">${esc(s.publisher)} ↗</a>`).join("");
+  const money=e.money?`<span class="pill money">${esc(e.money)}</span>`:"";
+  return `<article class="card" data-id="${e.id}">
+    <div class="date"><b>${e.date.slice(8,10)}</b><span class="mon">${fmtDate(e.date).split(" ")[0]} ${e.date.slice(0,4)}</span></div>
+    <div>
+      <h3>${esc(e.title)}</h3>
+      <p>${esc(e.summary)}</p>
+      <div class="meta">
+        <span class="pill status" style="background:${col}">${esc(e.status)}</span>
+        <span class="pill cat">${esc(e.category)}</span>
+        ${money}
+      </div>
+      <div class="srcs">${srcs}</div>
+    </div>
+  </article>`;
+}
+
+function render(){
+  const list=$("#list"); list.innerHTML="";
+  if(!filtered.length){$("#empty").style.display="block";$("#count").innerHTML="<b>0</b> entries";return}
+  $("#empty").style.display="none";
+  $("#count").innerHTML=`<b>${filtered.length}</b> of ${EVENTS.length} entries`;
+  let lastYear=null;
+  filtered.forEach(e=>{
+    if(e.date.slice(0,4)!==lastYear){
+      lastYear=e.date.slice(0,4);
+      const n=filtered.filter(x=>x.date.slice(0,4)===lastYear).length;
+      const h=document.createElement("div");h.className="yearhead";
+      h.innerHTML=`<h2>${lastYear}</h2><span class="ycount">${n} entries</span>`;
+      list.appendChild(h);
+    }
+    const d=document.createElement("div");d.innerHTML=card(e);list.appendChild(d.firstElementChild);
+  });
+  list.querySelectorAll(".card").forEach(c=>c.onclick=()=>openModal(c.dataset.id));
+}
+
+function apply(){
+  const q=($("#q").value||"").toLowerCase().trim();
+  const cat=$("#cat").value, st=$("#status").value, yr=$("#year").value, sort=$("#sort").value;
+  filtered=EVENTS.filter(e=>{
+    if(cat&&e.category!==cat)return false;
+    if(st&&e.status!==st)return false;
+    if(yr&&!e.date.startsWith(yr))return false;
+    if(!q)return true;
+    const hay=[e.title,e.summary,e.category,e.status,e.money||"",...e.people,...e.orgs,...e.tags,
+      ...e.sources.map(s=>s.publisher)].join(" ").toLowerCase();
+    return q.split(/\s+/).every(t=>hay.includes(t));
+  });
+  filtered.sort((a,b)=>sort==="asc"?a.date.localeCompare(b.date):b.date.localeCompare(a.date));
+  render();
+}
+
+function openModal(id){
+  const e=EVENTS.find(x=>x.id===id); if(!e)return;
+  const col=STATUS_COLORS[e.status]||"#9aa7b4";
+  $("#modalBody").innerHTML=`
+    <div class="mdate">${fmtDate(e.date)} · ${esc(e.category)}</div>
+    <h3>${esc(e.title)}</h3>
+    <div class="meta"><span class="pill status" style="background:${col}">${esc(e.status)}</span>
+    ${e.money?`<span class="pill money">${esc(e.money)}</span>`:""}
+    ${e.tags.map(t=>`<span class="pill">${esc(t)}</span>`).join("")}</div>
+    <p style="margin-top:16px">${esc(e.summary)}</p>
+    <div class="kv">
+      ${e.people.length?`<div><b>People:</b> ${e.people.map(esc).join(", ")}</div>`:""}
+      ${e.orgs.length?`<div><b>Organizations:</b> ${e.orgs.map(esc).join(", ")}</div>`:""}
+      <div><b>Record ID:</b> ${e.id}</div>
+    </div>
+    <div class="srclist"><div class="kv" style="border:0;padding:0;margin-bottom:8px"><b>Sources</b></div>
+    ${e.sources.map(s=>`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.publisher)} — original reporting ↗</a>`).join("")}
+    </div>`;
+  $("#modal").classList.add("open");
+  document.body.style.overflow="hidden";
+}
+$("#close").onclick=closeModal;
+$("#modal").onclick=ev=>{if(ev.target.id==="modal")closeModal()};
+document.addEventListener("keydown",ev=>{if(ev.key==="Escape")closeModal()});
+function closeModal(){$("#modal").classList.remove("open");document.body.style.overflow=""}
+
+function route(){
+  const id=(location.hash||"#timeline").slice(1);
+  const sec=["timeline","entities","method","data"].includes(id)?id:"timeline";
+  document.querySelectorAll(".section").forEach(s=>s.classList.toggle("active",s.id==="sec-"+sec));
+  if(sec!=="timeline")window.scrollTo({top:0,behavior:"instant"});
+}
+
+fetch("data/events.json").then(r=>r.json()).then(d=>{
+  DATA=d; EVENTS=d.events;
+  stats();
+  opt("#cat",Object.keys(d.meta.categories));
+  opt("#status",Object.keys(d.meta.statuses));
+  opt("#year",[...new Set(EVENTS.map(e=>e.date.slice(0,4)))].sort());
+  ["#q","#cat","#status","#year","#sort"].forEach(s=>$(s).addEventListener("input",apply));
+  $("#q").addEventListener("keydown",e=>{if(e.key==="Escape"){$("#q").value="";apply()}});
+  apply(); route();
+}).catch(err=>{
+  $("#list").innerHTML='<div class="empty">Could not load data/events.json. If you opened this file directly, run a local server (python3 -m http.server) or use the deployed site.</div>';
+});
+window.addEventListener("hashchange",route);
+</script>
+</body>
+</html>

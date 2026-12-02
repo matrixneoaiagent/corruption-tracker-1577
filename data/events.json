@@ -1,0 +1,1829 @@
+{
+ "meta": {
+  "title": "The Record \u2014 American Political Corruption Tracker",
+  "bounty": 1577,
+  "bountyUrl": "https://poidh.xyz/base/bounty/1577",
+  "coverage": {
+   "from": "2025-01-20",
+   "to": "2026-11-25"
+  },
+  "generated": "2026-12-02",
+  "entryCount": 57,
+  "sourceCount": 80,
+  "categories": {
+   "Conflicts of interest": 14,
+   "Self-dealing": 13,
+   "Retaliation & politicization": 12,
+   "Foreign influence": 7,
+   "Clemency & pardons": 5,
+   "Oversight & records": 4,
+   "Campaign finance": 2
+  },
+  "statuses": {
+   "Documented fact": 33,
+   "Allegation": 10,
+   "Criminal charge": 4,
+   "Settlement": 3,
+   "Court ruling": 3,
+   "Under investigation": 3,
+   "Official finding": 1
+  },
+  "months": {
+   "2025-01": 3,
+   "2025-02": 1,
+   "2025-04": 2,
+   "2025-05": 5,
+   "2025-07": 3,
+   "2025-08": 3,
+   "2025-09": 3,
+   "2025-10": 6,
+   "2025-11": 2,
+   "2025-12": 3,
+   "2026-01": 1,
+   "2026-03": 1,
+   "2026-04": 1,
+   "2026-05": 3,
+   "2026-06": 5,
+   "2026-07": 1,
+   "2026-08": 1,
+   "2026-09": 4,
+   "2026-10": 4,
+   "2026-11": 5
+  },
+  "topEntities": [
+   {
+    "name": "Donald Trump",
+    "type": "person",
+    "count": 46
+   },
+   {
+    "name": "U.S. Department of Justice",
+    "type": "org",
+    "count": 14
+   },
+   {
+    "name": "White House",
+    "type": "org",
+    "count": 7
+   },
+   {
+    "name": "Trump Organization",
+    "type": "org",
+    "count": 7
+   },
+   {
+    "name": "Donald Trump Jr.",
+    "type": "person",
+    "count": 6
+   },
+   {
+    "name": "Eric Trump",
+    "type": "person",
+    "count": 5
+   },
+   {
+    "name": "Internal Revenue Service",
+    "type": "org",
+    "count": 5
+   },
+   {
+    "name": "Government of Qatar",
+    "type": "org",
+    "count": 4
+   },
+   {
+    "name": "World Liberty Financial",
+    "type": "org",
+    "count": 4
+   },
+   {
+    "name": "James Comey",
+    "type": "person",
+    "count": 3
+   },
+   {
+    "name": "Lindsey Halligan",
+    "type": "person",
+    "count": 3
+   },
+   {
+    "name": "Letitia James",
+    "type": "person",
+    "count": 3
+   },
+   {
+    "name": "Elon Musk",
+    "type": "person",
+    "count": 3
+   },
+   {
+    "name": "John Bolton",
+    "type": "person",
+    "count": 2
+   },
+   {
+    "name": "Apple",
+    "type": "org",
+    "count": 2
+   },
+   {
+    "name": "Government of the UAE",
+    "type": "org",
+    "count": 2
+   },
+   {
+    "name": "Boeing",
+    "type": "org",
+    "count": 2
+   },
+   {
+    "name": "Bill Pulte",
+    "type": "person",
+    "count": 2
+   },
+   {
+    "name": "FHFA",
+    "type": "org",
+    "count": 2
+   },
+   {
+    "name": "Todd Blanche",
+    "type": "person",
+    "count": 2
+   },
+   {
+    "name": "U.S. Department of the Treasury",
+    "type": "org",
+    "count": 2
+   },
+   {
+    "name": "U.S. Department of Homeland Security",
+    "type": "org",
+    "count": 2
+   },
+   {
+    "name": "U.S. Office of Government Ethics",
+    "type": "org",
+    "count": 2
+   },
+   {
+    "name": "Ultimate Fighting Championship",
+    "type": "org",
+    "count": 2
+   }
+  ]
+ },
+ "events": [
+  {
+   "id": "ev-001",
+   "date": "2025-01-20",
+   "title": "Blanket clemency for January 6 defendants",
+   "summary": "On his first day back in office, Trump pardoned roughly 1,500 people charged in the Capitol attack and commuted the sentences of others, including leaders of the Proud Boys and Oath Keepers. More than 600 had been convicted of assaulting or resisting police. The move reversed prosecutions brought by the Justice Department he now oversees.",
+   "category": "Clemency & pardons",
+   "status": "Documented fact",
+   "people": [
+    "Donald Trump"
+   ],
+   "orgs": [
+    "Proud Boys",
+    "Oath Keepers",
+    "U.S. Department of Justice"
+   ],
+   "money": null,
+   "tags": [
+    "january 6",
+    "clemency",
+    "rule of law"
+   ],
+   "sources": [
+    {
+     "publisher": "The White House",
+     "url": "https://www.whitehouse.gov/presidential-actions/2025/01/granting-pardons-and-commutation-of-sentences-for-certain-offenses-relating-to-the-events-at-or-near-the-united-states-capitol-on-january-6-2021/"
+    },
+    {
+     "publisher": "NBC News",
+     "url": "https://www.nbcnews.com/politics/justice-department/trump-set-pardon-defendants-stormed-capitol-jan-6-2021-rcna187735"
+    },
+    {
+     "publisher": "The New York Times",
+     "url": "https://www.nytimes.com/2025/01/23/us/politics/jan-6-trump-pardon-capitol-riots-video-evidence.html"
+    }
+   ]
+  },
+  {
+   "id": "ev-002",
+   "date": "2025-01-20",
+   "title": "Security clearances and protection stripped from critics",
+   "summary": "Trump revoked security clearances for 50 former officials, including John Bolton and signatories of a letter about Hunter Biden's laptop, and cancelled Bolton's Secret Service detail. The White House framed the action as accountability for 'election interference'; critics called it retaliation against perceived enemies.",
+   "category": "Retaliation & politicization",
+   "status": "Documented fact",
+   "people": [
+    "Donald Trump",
+    "John Bolton"
+   ],
+   "orgs": [
+    "White House"
+   ],
+   "money": null,
+   "tags": [
+    "retaliation",
+    "security clearances"
+   ],
+   "sources": [
+    {
+     "publisher": "The New York Times",
+     "url": "https://www.nytimes.com/2025/01/21/us/politics/trump-john-bolton-security.html"
+    },
+    {
+     "publisher": "White House",
+     "url": "https://www.whitehouse.gov/presidential-actions/2025/01/holding-former-government-officials-accountablefor-election-interference-and-improper-disclosure-of-sensitive-governmental-information/"
+    }
+   ]
+  },
+  {
+   "id": "ev-003",
+   "date": "2025-01-29",
+   "title": "Meta pays $25 million to settle Trump's account-suspension suit",
+   "summary": "Meta agreed to pay $25 million to settle the lawsuit Trump filed after the company suspended his accounts following January 6. Most of the money was directed to a fund for his presidential library. The settlement ended a personal suit against a company with major business before the federal government.",
+   "category": "Self-dealing",
+   "status": "Settlement",
+   "people": [
+    "Donald Trump",
+    "Mark Zuckerberg"
+   ],
+   "orgs": [
+    "Meta"
+   ],
+   "money": "$25,000,000",
+   "tags": [
+    "settlement",
+    "big tech"
+   ],
+   "sources": [
+    {
+     "publisher": "The Wall Street Journal",
+     "url": "https://www.wsj.com/us-news/law/trump-signs-agreement-calling-for-meta-to-pay-25-million-to-settle-suit-6f734c8c"
+    }
+   ]
+  },
+  {
+   "id": "ev-004",
+   "date": "2025-02-10",
+   "title": "DOJ orders dismissal of Eric Adams's corruption case",
+   "summary": "Acting Deputy Attorney General Emil Bove ordered Manhattan federal prosecutors to drop bribery and fraud charges against New York City Mayor Eric Adams, explicitly suggesting the case could be revived after the mayoral election. The directive triggered resignations from prosecutors who refused to sign it; a judge later dismissed the charges with prejudice.",
+   "category": "Retaliation & politicization",
+   "status": "Documented fact",
+   "people": [
+    "Eric Adams",
+    "Emil Bove",
+    "Pam Bondi",
+    "Danielle Sassoon"
+   ],
+   "orgs": [
+    "U.S. Department of Justice",
+    "SDNY"
+   ],
+   "money": null,
+   "tags": [
+    "quid pro quo",
+    "prosecutorial independence"
+   ],
+   "sources": [
+    {
+     "publisher": "The New York Times",
+     "url": "https://www.nytimes.com/interactive/2025/02/10/nyregion/adams-case-dismiss-memo.html"
+    },
+    {
+     "publisher": "apnews.com",
+     "url": "https://apnews.com/article/eric-adams-indictment-109ef48bd49bc8adc1850709c99bf666"
+    }
+   ]
+  },
+  {
+   "id": "ev-005",
+   "date": "2025-04-08",
+   "title": "Stock trades the day before a tariff pause",
+   "summary": "Reporting found that Trump made trades worth as much as $12.8 million in Apple, Microsoft, Nvidia and Amazon the day before he announced a 90-day pause on reciprocal tariffs. The timing prompted insider-trading accusations from ethics experts and Democrats; the White House denied wrongdoing.",
+   "category": "Conflicts of interest",
+   "status": "Allegation",
+   "people": [
+    "Donald Trump"
+   ],
+   "orgs": [
+    "Apple",
+    "Microsoft",
+    "Nvidia",
+    "Amazon"
+   ],
+   "money": "$12,800,000",
+   "tags": [
+    "insider trading",
+    "tariffs",
+    "stock trades"
+   ],
+   "sources": [
+    {
+     "publisher": "The Guardian",
+     "url": "https://www.theguardian.com/us-news/2025/apr/10/donald-trump-ignites-insider-trading-accusations-after-global-tariffs-u-turn"
+    },
+    {
+     "publisher": "The New Republic",
+     "url": "https://newrepublic.com/post/212676/trump-stock-trades-one-day-before-tariffs-pause"
+    }
+   ]
+  },
+  {
+   "id": "ev-006",
+   "date": "2025-04-30",
+   "title": "Trump Organization signs golf and real-estate deal with Qatar",
+   "summary": "The Trump Organization announced a new real-estate and Trump Golf Course project with a Qatari government-linked partner. The deal was the latest in a series tying the president's private company to foreign governments whose policies are affected by U.S. diplomacy.",
+   "category": "Foreign influence",
+   "status": "Documented fact",
+   "people": [
+    "Donald Trump",
+    "Eric Trump",
+    "Donald Trump Jr."
+   ],
+   "orgs": [
+    "Trump Organization",
+    "Government of Qatar"
+   ],
+   "money": null,
+   "tags": [
+    "foreign government",
+    "emoluments",
+    "golf"
+   ],
+   "sources": [
+    {
+     "publisher": "The New York Times",
+     "url": "https://www.nytimes.com/2025/04/30/world/middleeast/trump-family-qatar-dubai.html"
+    }
+   ]
+  },
+  {
+   "id": "ev-007",
+   "date": "2025-05-01",
+   "title": "UAE-backed fund puts $2 billion into World Liberty Financial",
+   "summary": "An Abu Dhabi investment firm backed by the UAE said it would invest $2 billion in a stablecoin issued by World Liberty Financial, the crypto venture majority-owned by Trump and his family. The announcement raised conflict-of-interest questions because the UAE was simultaneously seeking favorable treatment from Washington.",
+   "category": "Foreign influence",
+   "status": "Documented fact",
+   "people": [
+    "Donald Trump",
+    "Zach Witkoff"
+   ],
+   "orgs": [
+    "World Liberty Financial",
+    "MGX",
+    "Binance",
+    "Government of the UAE"
+   ],
+   "money": "$2,000,000,000",
+   "tags": [
+    "crypto",
+    "foreign investment",
+    "stablecoin"
+   ],
+   "sources": [
+    {
+     "publisher": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/news/uae-funnels-2bn-trump-cryptocurrency-093108539.html"
+    },
+    {
+     "publisher": "Reuters",
+     "url": "https://www.reuters.com/world/middle-east/wlfs-zach-witkoff-usd1-selected-official-stablecoin-mgx-investment-binance-2025-05-01/"
+    }
+   ]
+  },
+  {
+   "id": "ev-008",
+   "date": "2025-05-21",
+   "title": "Pentagon accepts a $400 million jet from Qatar",
+   "summary": "The Defense Department accepted a Boeing 747-8 valued at about $400 million as a gift from Qatar's royal family, to be converted into Air Force One. Later reporting said people close to Trump had solicited the gift. The arrangement raised constitutional emoluments questions and concerns about foreign influence over the president.",
+   "category": "Foreign influence",
+   "status": "Documented fact",
+   "people": [
+    "Donald Trump"
+   ],
+   "orgs": [
+    "U.S. Department of Defense",
+    "Government of Qatar",
+    "Boeing"
+   ],
+   "money": "$400,000,000",
+   "tags": [
+    "emoluments",
+    "air force one",
+    "gift"
+   ],
+   "sources": [
+    {
+     "publisher": "HuffPost",
+     "url": "https://www.huffpost.com/entry/defense-department-accepts-boeing-747-from-qatar-for-trumps-use_n_682e2274e4b05544a320173c"
+    },
+    {
+     "publisher": "The Atlantic",
+     "url": "https://www.theatlantic.com/national-security/2026/08/qatar-jet-donald-trump/688321/"
+    },
+    {
+     "publisher": "nytimes.com",
+     "url": "https://www.nytimes.com/2025/05/19/us/politics/trump-air-force-one-qatar-jet.html"
+    }
+   ]
+  },
+  {
+   "id": "ev-009",
+   "date": "2025-05-22",
+   "title": "$TRUMP token holders get dinner with the president",
+   "summary": "Trump hosted a gala at his private golf club for the largest holders of $TRUMP, his family's meme coin, with the top 25 invited to a VIP reception. He spoke behind a lectern bearing the presidential seal. Watchdogs said the event monetized access to the presidency; many token buyers lost money.",
+   "category": "Conflicts of interest",
+   "status": "Documented fact",
+   "people": [
+    "Donald Trump"
+   ],
+   "orgs": [
+    "Trump Organization",
+    "World Liberty Financial"
+   ],
+   "money": null,
+   "tags": [
+    "crypto",
+    "pay-to-play",
+    "access"
+   ],
+   "sources": [
+    {
+     "publisher": "The Guardian",
+     "url": "https://www.theguardian.com/us-news/2025/may/22/trump-crypto-sweepstakes-dinner"
+    },
+    {
+     "publisher": "AP News",
+     "url": "https://apnews.com/article/trump-crypto-projects-industry-scam-memecoin-0e2d7ca5170bf594d44a391884ec52b3"
+    }
+   ]
+  },
+  {
+   "id": "ev-010",
+   "date": "2025-05-27",
+   "title": "Pardon follows a $1 million-per-person fundraiser",
+   "summary": "The New York Times reported that Trump pardoned convicted tax cheat Paul Walczak shortly after Walczak's mother attended a $1 million-per-person fundraising dinner at Mar-a-Lago. The pardon spared Walczak 18 months in prison and $4.4 million in restitution. The White House denied a connection.",
+   "category": "Clemency & pardons",
+   "status": "Allegation",
+   "people": [
+    "Donald Trump",
+    "Paul Walczak",
+    "Elizabeth Fago"
+   ],
+   "orgs": [
+    "White House"
+   ],
+   "money": "$4,400,000",
+   "tags": [
+    "pardon",
+    "donor access"
+   ],
+   "sources": [
+    {
+     "publisher": "The New York Times",
+     "url": "https://www.nytimes.com/2025/05/27/us/politics/trump-pardon-paul-walczak-tax-crimes.html"
+    }
+   ]
+  },
+  {
+   "id": "ev-011",
+   "date": "2025-05-28",
+   "title": "Clemency for allies, donors and celebrities",
+   "summary": "Trump granted clemency to more than two dozen people, including a former gang leader convicted of murder, two reality-TV stars and several Republican figures. Days earlier, the adviser overseeing pardons posted 'No MAGA left behind.' The batch reinforced a pattern of clemency flowing to political allies.",
+   "category": "Clemency & pardons",
+   "status": "Documented fact",
+   "people": [
+    "Donald Trump",
+    "Ed Martin"
+   ],
+   "orgs": [
+    "White House"
+   ],
+   "money": null,
+   "tags": [
+    "clemency",
+    "patronage"
+   ],
+   "sources": [
+    {
+     "publisher": "Wall Street Journal",
+     "url": "https://www.wsj.com/us-news/trump-grants-clemency-to-over-two-dozen-including-former-gang-leader-7423af53"
+    },
+    {
+     "publisher": "The New York Times",
+     "url": "https://www.nytimes.com/2025/05/28/us/politics/trump-pardons-hoover-grimm-chrisley.html"
+    }
+   ]
+  },
+  {
+   "id": "ev-012",
+   "date": "2025-07-02",
+   "title": "Paramount pays $16 million to settle Trump's CBS suit",
+   "summary": "Paramount agreed to pay $16 million toward Trump's presidential library to settle his personal lawsuit over a '60 Minutes' interview. Lawyers across the spectrum called the suit weak, and senators questioned whether the payout was tied to the FCC's review of Paramount's merger with Skydance.",
+   "category": "Self-dealing",
+   "status": "Settlement",
+   "people": [
+    "Donald Trump",
+    "Shari Redstone"
+   ],
+   "orgs": [
+    "Paramount",
+    "CBS",
+    "Skydance",
+    "FCC"
+   ],
+   "money": "$16,000,000",
+   "tags": [
+    "media",
+    "merger",
+    "settlement"
+   ],
+   "sources": [
+    {
+     "publisher": "The New York Times",
+     "url": "https://www.nytimes.com/2025/07/02/business/media/paramount-trump-60-minutes-lawsuit.html"
+    },
+    {
+     "publisher": "Reuters",
+     "url": "https://www.reuters.com/business/media-telecom/senators-question-paramounts-redstone-over-60-minutes-settlement-attempts-with-2025-05-20/"
+    }
+   ]
+  },
+  {
+   "id": "ev-013",
+   "date": "2025-07-03",
+   "title": "Ambassador nominee routed a donor's $100,000 payment",
+   "summary": "Days before her confirmation hearing to be ambassador to Greece, Kimberly Guilfoyle instructed a donor to send $100,000 to her American Express account to avoid detection, according to Wall Street Journal reporting. The episode drew scrutiny of foreign-funding and ethics rules for nominees.",
+   "category": "Campaign finance",
+   "status": "Allegation",
+   "people": [
+    "Kimberly Guilfoyle"
+   ],
+   "orgs": [
+    "U.S. Department of State"
+   ],
+   "money": "$100,000",
+   "tags": [
+    "donor",
+    "ambassador",
+    "ethics"
+   ],
+   "sources": [
+    {
+     "publisher": "Wall Street Journal",
+     "url": "https://www.wsj.com/politics/policy/guilfoyle-amex-donor-100-000-0e02cdc3"
+    }
+   ]
+  },
+  {
+   "id": "ev-014",
+   "date": "2025-07-31",
+   "title": "A $200 million White House ballroom",
+   "summary": "Trump announced a $200 million ballroom project at the White House, claiming it would not touch the existing building. The project was later tied to private donors and proceeded through demolition of the East Wing before required reviews, prompting lawsuits and congressional scrutiny.",
+   "category": "Self-dealing",
+   "status": "Documented fact",
+   "people": [
+    "Donald Trump"
+   ],
+   "orgs": [
+    "White House",
+    "National Capital Planning Commission"
+   ],
+   "money": "$200,000,000",
+   "tags": [
+    "ballroom",
+    "donors",
+    "construction"
+   ],
+   "sources": [
+    {
+     "publisher": "www.nypost.com",
+     "url": "https://nypost.com/2025/07/31/us-news/construction-on-200-million-white-house-ballroom-to-begin-in-september/"
+    },
+    {
+     "publisher": "Snopes",
+     "url": "https://www.snopes.com//fact-check/trump-white-house-ballroom-construction/"
+    }
+   ]
+  },
+  {
+   "id": "ev-015",
+   "date": "2025-08-06",
+   "title": "Apple's gold plaque and a tariff exemption",
+   "summary": "Apple announced an additional $100 billion in U.S. investment and CEO Tim Cook gave Trump a plaque with a 24-karat gold base. The exchange came as Apple sought relief from a proposed 100% tariff on semiconductors. Ethics experts questioned the mixing of presidential policy and personal gifts.",
+   "category": "Conflicts of interest",
+   "status": "Documented fact",
+   "people": [
+    "Donald Trump",
+    "Tim Cook"
+   ],
+   "orgs": [
+    "Apple"
+   ],
+   "money": null,
+   "tags": [
+    "tariffs",
+    "gift",
+    "big tech"
+   ],
+   "sources": [
+    {
+     "publisher": "www.cnn.com",
+     "url": "https://www.cnn.com/2025/08/06/politics/video/tim-cook-oval-office-trump-gift-gold-vrtc"
+    },
+    {
+     "publisher": "www.apnews.com",
+     "url": "https://apnews.com/article/trump-apple-100-billion-investment-47d41d07cac5e914adeee7c4c28c0166"
+    },
+    {
+     "publisher": "yahoo!Finance",
+     "url": "https://finance.yahoo.com/news/apple-is-back-on-trumps-good-side-the-cost-600-billion-113413035.html"
+    }
+   ]
+  },
+  {
+   "id": "ev-016",
+   "date": "2025-08-08",
+   "title": "IRS commissioner fired in dispute over taxpayer data",
+   "summary": "Trump fired IRS Commissioner Billy Long, the fifth commissioner of his term, after the agency refused to hand over confidential taxpayer information on people the administration suspected of being in the country illegally. The standoff highlighted pressure on tax privacy safeguards.",
+   "category": "Retaliation & politicization",
+   "status": "Documented fact",
+   "people": [
+    "Donald Trump",
+    "Billy Long"
+   ],
+   "orgs": [
+    "Internal Revenue Service"
+   ],
+   "money": null,
+   "tags": [
+    "tax privacy",
+    "immigration",
+    "agency independence"
+   ],
+   "sources": [
+    {
+     "publisher": "The Guardian",
+     "url": "https://www.theguardian.com/us-news/2025/aug/09/billy-long-irs-removal-immigrant-data-trump"
+    }
+   ]
+  },
+  {
+   "id": "ev-017",
+   "date": "2025-08-20",
+   "title": "Pressure campaign against Federal Reserve Governor Lisa Cook",
+   "summary": "After Federal Housing Finance Agency director Bill Pulte accused Lisa Cook of mortgage fraud, Trump demanded her resignation and then purported to fire her. Cook refused and sued, arguing the president lacked cause to remove a Fed governor. The episode was widely seen as an attempt to politicize the central bank.",
+   "category": "Retaliation & politicization",
+   "status": "Allegation",
+   "people": [
+    "Donald Trump",
+    "Lisa Cook",
+    "Bill Pulte"
+   ],
+   "orgs": [
+    "Federal Reserve",
+    "FHFA"
+   ],
+   "money": null,
+   "tags": [
+    "fed independence",
+    "mortgage fraud",
+    "removal"
+   ],
+   "sources": [
+    {
+     "publisher": "The New York Times",
+     "url": "https://www.nytimes.com/2025/08/20/us/politics/trump-fed-resign-lisa-cook-governor.html"
+    }
+   ]
+  },
+  {
+   "id": "ev-018",
+   "date": "2025-09-01",
+   "title": "World Liberty token adds billions to the family's wealth",
+   "summary": "World Liberty Financial, founded and majority-owned by Trump and his family, launched a crypto token that immediately added roughly $5 billion to the family's paper wealth. Trump held an unspecified stake. The launch deepened concerns that policy toward digital assets was enriching the president's family.",
+   "category": "Conflicts of interest",
+   "status": "Documented fact",
+   "people": [
+    "Donald Trump",
+    "Eric Trump",
+    "Donald Trump Jr."
+   ],
+   "orgs": [
+    "World Liberty Financial"
+   ],
+   "money": "$5,000,000,000",
+   "tags": [
+    "crypto",
+    "family business"
+   ],
+   "sources": [
+    {
+     "publisher": "ABC News",
+     "url": "https://abcnews.com/US/trump-family-profits-launch-world-liberty-financial-crypto/story?id=125179318"
+    },
+    {
+     "publisher": "The Guardian",
+     "url": "https://www.theguardian.com/technology/2025/sep/02/trump-world-liberty-financial-cryptocurrency"
+    }
+   ]
+  },
+  {
+   "id": "ev-019",
+   "date": "2025-09-05",
+   "title": "G20 summit booked at Trump's Doral resort",
+   "summary": "Trump announced that the 2026 G20 summit would be held at Trump National Doral, his Miami golf resort. He had abandoned the same plan for 2020 after bipartisan ethics backlash. Hosting foreign leaders at a president-owned property raises domestic and foreign emoluments questions.",
+   "category": "Self-dealing",
+   "status": "Documented fact",
+   "people": [
+    "Donald Trump"
+   ],
+   "orgs": [
+    "Trump Organization",
+    "Trump National Doral",
+    "G20"
+   ],
+   "money": null,
+   "tags": [
+    "emoluments",
+    "g20",
+    "resort"
+   ],
+   "sources": [
+    {
+     "publisher": "NBC News",
+     "url": "https://www.nbcnews.com/politics/white-house/trump-g20-summit-doral-resort-miami-2026-rcna229477"
+    },
+    {
+     "publisher": "www.cbsnews.com",
+     "url": "https://www.cbsnews.com/news/trump-g20-summit-2026-doral-resort-florida/"
+    }
+   ]
+  },
+  {
+   "id": "ev-020",
+   "date": "2025-09-25",
+   "title": "James Comey indicted",
+   "summary": "The Justice Department indicted former FBI Director James Comey on false-statement and obstruction charges stemming from 2020 Senate testimony. Trump had publicly demanded prosecutions of Comey and other perceived enemies. The case was later dismissed after a judge found the prosecutor was unlawfully appointed.",
+   "category": "Retaliation & politicization",
+   "status": "Criminal charge",
+   "people": [
+    "James Comey",
+    "Donald Trump",
+    "Lindsey Halligan"
+   ],
+   "orgs": [
+    "U.S. Department of Justice"
+   ],
+   "money": null,
+   "tags": [
+    "prosecution",
+    "retaliation"
+   ],
+   "sources": [
+    {
+     "publisher": "ABC News",
+     "url": "https://abcnews.com/US/justice-america-trump-applauds-indictment-dirty-cop-james/story?id=125958551"
+    }
+   ]
+  },
+  {
+   "id": "ev-021",
+   "date": "2025-10-09",
+   "title": "New York Attorney General Letitia James indicted",
+   "summary": "A federal grand jury in Virginia indicted New York Attorney General Letitia James, a Democrat who had won a civil fraud judgment against Trump. Trump had repeatedly called for her prosecution. Grand juries later declined to re-indict, and the case was dismissed over the prosecutor's unlawful appointment.",
+   "category": "Retaliation & politicization",
+   "status": "Criminal charge",
+   "people": [
+    "Letitia James",
+    "Donald Trump",
+    "Lindsey Halligan"
+   ],
+   "orgs": [
+    "U.S. Department of Justice"
+   ],
+   "money": null,
+   "tags": [
+    "prosecution",
+    "retaliation"
+   ],
+   "sources": [
+    {
+     "publisher": "CNN",
+     "url": "https://www.cnn.com/2025/10/09/politics/letitia-james-grand-jury-trump-indictment"
+    }
+   ]
+  },
+  {
+   "id": "ev-022",
+   "date": "2025-10-14",
+   "title": "John Bolton indicted over classified material",
+   "summary": "Former national security adviser John Bolton was indicted on charges related to mishandling classified information. He was the third prominent Trump critic charged in a matter of weeks. Critics described a pattern of using the Justice Department against political opponents.",
+   "category": "Retaliation & politicization",
+   "status": "Criminal charge",
+   "people": [
+    "John Bolton",
+    "Donald Trump"
+   ],
+   "orgs": [
+    "U.S. Department of Justice"
+   ],
+   "money": null,
+   "tags": [
+    "classified documents",
+    "prosecution"
+   ],
+   "sources": [
+    {
+     "publisher": "NBC News",
+     "url": "https://www.nbcnews.com/politics/justice-department/john-bolton-indicted-trump-rcna236983"
+    }
+   ]
+  },
+  {
+   "id": "ev-023",
+   "date": "2025-10-17",
+   "title": "Prosecutor fired for refusing to charge James",
+   "summary": "Federal prosecutor Elizabeth Yusi was fired after refusing to bring mortgage-fraud charges against Letitia James, according to reporting. The dismissal added to evidence that career prosecutors were being removed for resisting politically directed cases.",
+   "category": "Retaliation & politicization",
+   "status": "Documented fact",
+   "people": [
+    "Elizabeth Yusi",
+    "Letitia James",
+    "Donald Trump"
+   ],
+   "orgs": [
+    "U.S. Department of Justice"
+   ],
+   "money": null,
+   "tags": [
+    "prosecutorial independence",
+    "firing"
+   ],
+   "sources": [
+    {
+     "publisher": "The New York Times",
+     "url": "https://www.nytimes.com/2025/10/17/us/politics/trump-prosecutor-fired-letitia-james.html"
+    }
+   ]
+  },
+  {
+   "id": "ev-024",
+   "date": "2025-10-17",
+   "title": "George Santos's sentence commuted",
+   "summary": "Trump commuted the seven-year sentence of former Republican congressman George Santos after less than three months, freeing him from prison on fraud and identity-theft convictions. The commutation was one of several benefiting political allies.",
+   "category": "Clemency & pardons",
+   "status": "Documented fact",
+   "people": [
+    "George Santos",
+    "Donald Trump"
+   ],
+   "orgs": [
+    "U.S. Department of Justice"
+   ],
+   "money": null,
+   "tags": [
+    "commutation",
+    "fraud"
+   ],
+   "sources": [
+    {
+     "publisher": "Reuters",
+     "url": "https://www.reuters.com/world/trump-commutes-former-congressman-george-santos-prison-sentence-2025-10-17/"
+    }
+   ]
+  },
+  {
+   "id": "ev-025",
+   "date": "2025-10-21",
+   "title": "Trump demands $230 million from the Justice Department",
+   "summary": "Trump sought $230 million in damages from the Justice Department over investigations into his 2016 campaign and the Mar-a-Lago documents search. The demand raised concerns that a president was seeking payment from the agency he controls, and it preceded a later settlement with unusual terms.",
+   "category": "Self-dealing",
+   "status": "Documented fact",
+   "people": [
+    "Donald Trump"
+   ],
+   "orgs": [
+    "U.S. Department of Justice"
+   ],
+   "money": "$230,000,000",
+   "tags": [
+    "settlement",
+    "doj"
+   ],
+   "sources": [
+    {
+     "publisher": "ABC News",
+     "url": "https://abcnews.com/US/trump-seeking-230m-settlement-doj/story?id=126772259"
+    },
+    {
+     "publisher": "The New York Times",
+     "url": "https://www.nytimes.com/2025/10/21/us/politics/trump-justice-department-compensation.html"
+    }
+   ]
+  },
+  {
+   "id": "ev-026",
+   "date": "2025-10-30",
+   "title": "Fannie Mae ethics watchdogs fired",
+   "summary": "The administration fired nearly a dozen officials in Fannie Mae's ethics and internal-investigations unit. They had been examining whether FHFA director Bill Pulte improperly obtained mortgage records of Democrats. The firings removed the officials investigating a senior Trump appointee.",
+   "category": "Retaliation & politicization",
+   "status": "Documented fact",
+   "people": [
+    "Bill Pulte",
+    "Donald Trump"
+   ],
+   "orgs": [
+    "Fannie Mae",
+    "FHFA"
+   ],
+   "money": null,
+   "tags": [
+    "whistleblower",
+    "firings",
+    "mortgage records"
+   ],
+   "sources": [
+    {
+     "publisher": "The Wall Street Journal",
+     "url": "https://www.wsj.com/politics/policy/trump-administration-fires-fannie-mae-ethics-officials-88a0684a"
+    }
+   ]
+  },
+  {
+   "id": "ev-027",
+   "date": "2025-11-10",
+   "title": "Pardons for the 2020 election overturn team",
+   "summary": "Trump pardoned Rudy Giuliani, John Eastman, Mark Meadows, Sidney Powell, Boris Epshteyn and others involved in efforts to overturn the 2020 election. The pardons were largely symbolic because most had not been charged federally, but they signaled protection for allies in the effort.",
+   "category": "Clemency & pardons",
+   "status": "Documented fact",
+   "people": [
+    "Rudy Giuliani",
+    "John Eastman",
+    "Mark Meadows",
+    "Sidney Powell",
+    "Boris Epshteyn",
+    "Donald Trump"
+   ],
+   "orgs": [
+    "White House"
+   ],
+   "money": null,
+   "tags": [
+    "pardon",
+    "2020 election"
+   ],
+   "sources": [
+    {
+     "publisher": "The New York Times",
+     "url": "https://www.nytimes.com/2025/11/10/us/giuilani-pardon-trump-john-eastman-sidney-powell.html"
+    }
+   ]
+  },
+  {
+   "id": "ev-028",
+   "date": "2025-11-24",
+   "title": "James and Comey cases dismissed",
+   "summary": "A federal judge dismissed the indictments of Letitia James and James Comey after finding that Lindsey Halligan, a former Trump personal attorney, had not been lawfully appointed as U.S. attorney when she brought the charges. The ruling undercut the administration's politically charged prosecutions.",
+   "category": "Retaliation & politicization",
+   "status": "Court ruling",
+   "people": [
+    "Letitia James",
+    "James Comey",
+    "Lindsey Halligan"
+   ],
+   "orgs": [
+    "U.S. Department of Justice"
+   ],
+   "money": null,
+   "tags": [
+    "unlawful appointment",
+    "dismissal"
+   ],
+   "sources": [
+    {
+     "publisher": "NBC News",
+     "url": "https://www.nbcnews.com/politics/justice-department/judge-dismisses-cases-james-comey-letitia-james-finding-prosecutor-was-rcna244775"
+    }
+   ]
+  },
+  {
+   "id": "ev-029",
+   "date": "2025-12-14",
+   "title": "SEC retreat on crypto enforcement",
+   "summary": "A New York Times investigation found that since Trump returned to office the SEC paused, reduced or dropped cases against 60% of the crypto firms it had been pursuing, and dropped every case against firms tied to the Trump family. The pattern followed heavy crypto-industry spending on the 2024 election.",
+   "category": "Conflicts of interest",
+   "status": "Documented fact",
+   "people": [
+    "Donald Trump",
+    "Paul Atkins"
+   ],
+   "orgs": [
+    "U.S. Securities and Exchange Commission"
+   ],
+   "money": null,
+   "tags": [
+    "crypto",
+    "enforcement",
+    "regulatory capture"
+   ],
+   "sources": [
+    {
+     "publisher": "The New York Times",
+     "url": "https://www.nytimes.com/2025/12/14/us/politics/sec-crypto-firms-trump-investigation.html"
+    }
+   ]
+  },
+  {
+   "id": "ev-030",
+   "date": "2025-12-22",
+   "title": "Top DOJ official held crypto while ending crypto probes",
+   "summary": "ProPublica reported that Deputy Attorney General Todd Blanche held between $159,000 and $485,000 in cryptocurrency assets when he ordered an end to investigations into crypto companies. Legal experts said the holdings appeared to violate conflicts-of-interest law and his ethics agreement.",
+   "category": "Conflicts of interest",
+   "status": "Allegation",
+   "people": [
+    "Todd Blanche"
+   ],
+   "orgs": [
+    "U.S. Department of Justice"
+   ],
+   "money": "$159,000-$485,000",
+   "tags": [
+    "crypto",
+    "ethics",
+    "conflict"
+   ],
+   "sources": [
+    {
+     "publisher": "ProPublica",
+     "url": "https://www.propublica.org/article/todd-blanche-crypto-doj-trump"
+    }
+   ]
+  },
+  {
+   "id": "ev-031",
+   "date": "2025-12-23",
+   "title": "Epstein files renew questions about Trump and Mar-a-Lago",
+   "summary": "A new release of Epstein-related documents included subpoenas sent to Mar-a-Lago and an email saying Trump had flown on Epstein's private jet more times than previously reported. The release intensified scrutiny of the administration's handling of the files and of Trump's earlier statements.",
+   "category": "Oversight & records",
+   "status": "Documented fact",
+   "people": [
+    "Donald Trump",
+    "Jeffrey Epstein"
+   ],
+   "orgs": [
+    "U.S. Department of Justice"
+   ],
+   "money": null,
+   "tags": [
+    "epstein",
+    "transparency"
+   ],
+   "sources": [
+    {
+     "publisher": "The New York Times",
+     "url": "https://www.nytimes.com/live/2025/12/23/us/epstein-files-trump"
+    }
+   ]
+  },
+  {
+   "id": "ev-032",
+   "date": "2026-01-29",
+   "title": "Trump sues the IRS and Treasury for $10 billion",
+   "summary": "Trump, his sons and the Trump Organization sued the IRS and Treasury over leaks of confidential tax information, seeking at least $10 billion. The suit pitted the president against agencies he oversees and preceded a settlement that critics called self-dealing.",
+   "category": "Self-dealing",
+   "status": "Documented fact",
+   "people": [
+    "Donald Trump",
+    "Eric Trump",
+    "Donald Trump Jr."
+   ],
+   "orgs": [
+    "Internal Revenue Service",
+    "U.S. Department of the Treasury",
+    "Trump Organization"
+   ],
+   "money": "$10,000,000,000",
+   "tags": [
+    "lawsuit",
+    "tax records",
+    "conflict"
+   ],
+   "sources": [
+    {
+     "publisher": "CNBC",
+     "url": "https://www.cnbc.com/2026/01/29/trump-sues-irs-and-treasury-for-10-billion-over-leak-of-tax-records.html"
+    },
+    {
+     "publisher": "The New York Times",
+     "url": "https://www.nytimes.com/2026/03/31/us/politics/trump-irs-lawsuit-doj.html"
+    }
+   ]
+  },
+  {
+   "id": "ev-033",
+   "date": "2026-03-24",
+   "title": "Noem approves no-bid luxury jets from a donor",
+   "summary": "On her last day as Homeland Security secretary, Kristi Noem approved the purchase of three luxury jets worth hundreds of millions of dollars in a no-bid contract with one of her political donors, according to the New York Times. The deal drew questions about procurement rules and donor favoritism.",
+   "category": "Conflicts of interest",
+   "status": "Documented fact",
+   "people": [
+    "Kristi Noem"
+   ],
+   "orgs": [
+    "U.S. Department of Homeland Security"
+   ],
+   "money": "Hundreds of millions",
+   "tags": [
+    "no-bid contract",
+    "donor",
+    "procurement"
+   ],
+   "sources": [
+    {
+     "publisher": "The New York Times",
+     "url": "https://www.nytimes.com/2026/10/04/us/politics/kristi-noem-planes-donor.html"
+    }
+   ]
+  },
+  {
+   "id": "ev-034",
+   "date": "2026-04-28",
+   "title": "Comey indicted again, this time over an Instagram post",
+   "summary": "A grand jury indicted former FBI Director James Comey on charges of threatening the president over an Instagram image of seashells arranged as '86 47.' The charge was widely criticized as an aggressive use of criminal law against a prominent critic.",
+   "category": "Retaliation & politicization",
+   "status": "Criminal charge",
+   "people": [
+    "James Comey",
+    "Donald Trump"
+   ],
+   "orgs": [
+    "U.S. Department of Justice"
+   ],
+   "money": null,
+   "tags": [
+    "prosecution",
+    "free speech"
+   ],
+   "sources": [
+    {
+     "publisher": "www.cbsnews.com",
+     "url": "https://www.cbsnews.com/news/james-comey-indicted-again-by-justice-dept/"
+    }
+   ]
+  },
+  {
+   "id": "ev-035",
+   "date": "2026-05-14",
+   "title": "Financial disclosure shows $220 million in three months",
+   "summary": "Office of Government Ethics filings showed at least $220 million in financial transactions by Trump in the first three months of 2026, including thousands of stock trades. The disclosure renewed questions about how presidential policy could affect his portfolio.",
+   "category": "Conflicts of interest",
+   "status": "Documented fact",
+   "people": [
+    "Donald Trump"
+   ],
+   "orgs": [
+    "U.S. Office of Government Ethics"
+   ],
+   "money": "$220,000,000",
+   "tags": [
+    "financial disclosure",
+    "stock trades"
+   ],
+   "sources": [
+    {
+     "publisher": "NBC News",
+     "url": "https://www.nbcnews.com/business/business-news/trump-ethics-filing-reveals-thousands-trades-tied-us-stocks-rcna345197"
+    }
+   ]
+  },
+  {
+   "id": "ev-036",
+   "date": "2026-05-18",
+   "title": "A $1.8 billion 'anti-weaponization' fund",
+   "summary": "After Trump dropped his $10 billion suit against the IRS, the Justice Department announced a $1.8 billion fund for people who say they suffered 'lawfare.' Democrats warned it could become a slush fund for Trump allies and January 6 defendants.",
+   "category": "Self-dealing",
+   "status": "Documented fact",
+   "people": [
+    "Donald Trump",
+    "Todd Blanche"
+   ],
+   "orgs": [
+    "U.S. Department of Justice",
+    "Internal Revenue Service"
+   ],
+   "money": "$1,800,000,000",
+   "tags": [
+    "slush fund",
+    "settlement"
+   ],
+   "sources": [
+    {
+     "publisher": "NBC News",
+     "url": "https://www.nbcnews.com/politics/donald-trump/trump-voluntarily-drops-10-billion-lawsuit-irs-leaked-tax-records-rcna345193"
+    }
+   ]
+  },
+  {
+   "id": "ev-037",
+   "date": "2026-05-19",
+   "title": "Settlement bars IRS from investigating Trump's past taxes",
+   "summary": "A term added to the settlement of Trump's suit against the IRS barred the agency from bringing claims against Trump, his family or his businesses for past tax issues. Ethics experts called the provision an extraordinary grant of immunity from tax enforcement.",
+   "category": "Self-dealing",
+   "status": "Settlement",
+   "people": [
+    "Donald Trump",
+    "Eric Trump",
+    "Donald Trump Jr."
+   ],
+   "orgs": [
+    "Internal Revenue Service",
+    "Trump Organization"
+   ],
+   "money": null,
+   "tags": [
+    "tax immunity",
+    "settlement"
+   ],
+   "sources": [
+    {
+     "publisher": "CNN",
+     "url": "https://www.cnn.com/2026/05/19/politics/irs-barred-investigating-trump-new-settlement-term"
+    }
+   ]
+  },
+  {
+   "id": "ev-038",
+   "date": "2026-06-06",
+   "title": "Lawsuit challenges a UFC fight on the White House grounds",
+   "summary": "The Public Integrity Project sued to stop a UFC event planned on White House grounds, alleging it would financially benefit Trump and UFC president Dana White and lacked congressional authorization or environmental review. The case tested the line between public property and private profit.",
+   "category": "Self-dealing",
+   "status": "Under investigation",
+   "people": [
+    "Donald Trump",
+    "Dana White"
+   ],
+   "orgs": [
+    "Ultimate Fighting Championship",
+    "Public Integrity Project"
+   ],
+   "money": null,
+   "tags": [
+    "white house",
+    "ufc",
+    "private benefit"
+   ],
+   "sources": [
+    {
+     "publisher": "CNN",
+     "url": "https://www.cnn.com/2026/06/07/politics/ufc-fight-white-house-lawsuit"
+    }
+   ]
+  },
+  {
+   "id": "ev-039",
+   "date": "2026-06-09",
+   "title": "Trump Organization sells 'Freedom 250' coins",
+   "summary": "The Trump Organization began selling silver and gold coins branded with Trump's face and signature to promote the UFC 'Freedom 250' fight. The merchandise blended presidential imagery, a private business and a publicly staged event.",
+   "category": "Self-dealing",
+   "status": "Documented fact",
+   "people": [
+    "Donald Trump",
+    "Donald Trump Jr.",
+    "Eric Trump"
+   ],
+   "orgs": [
+    "Trump Organization",
+    "Ultimate Fighting Championship"
+   ],
+   "money": null,
+   "tags": [
+    "merchandising",
+    "brand",
+    "ufc"
+   ],
+   "sources": [
+    {
+     "publisher": "HuffPost",
+     "url": "https://www.huffpost.com/entry/trump-organization-ufc-selling-freedom-250-coins_n_6a26db25e4b0626f4fe031e5"
+    }
+   ]
+  },
+  {
+   "id": "ev-040",
+   "date": "2026-06-10",
+   "title": "SpaceX land swap faces lawsuit",
+   "summary": "Plaintiffs sued the Interior Department over a plan to transfer 725 acres from the Lower Rio Grande National Wildlife Refuge to SpaceX in exchange for less valuable land elsewhere. The swap raised questions about favoritism toward a company whose owner has advised the president.",
+   "category": "Conflicts of interest",
+   "status": "Under investigation",
+   "people": [
+    "Elon Musk"
+   ],
+   "orgs": [
+    "SpaceX",
+    "U.S. Department of the Interior"
+   ],
+   "money": null,
+   "tags": [
+    "land swap",
+    "environment",
+    "musk"
+   ],
+   "sources": [
+    {
+     "publisher": "Time",
+     "url": "https://time.com/article/2026/09/23/spacex-texas-land-swap-what-to-know/"
+    }
+   ]
+  },
+  {
+   "id": "ev-041",
+   "date": "2026-06-19",
+   "title": "Qatar-funded Air Force One unveiled",
+   "summary": "Trump unveiled the interim Air Force One, a Boeing VC-25B gifted by Qatar's royal family. The plane's acceptance had already prompted emoluments and foreign-influence concerns, which intensified when Trump began using it for official travel.",
+   "category": "Foreign influence",
+   "status": "Documented fact",
+   "people": [
+    "Donald Trump"
+   ],
+   "orgs": [
+    "U.S. Air Force",
+    "Government of Qatar",
+    "Boeing"
+   ],
+   "money": "$400,000,000",
+   "tags": [
+    "emoluments",
+    "air force one"
+   ],
+   "sources": [
+    {
+     "publisher": "The Hill",
+     "url": "https://thehill.com/homenews/administration/5932262-trump-air-force-one-qatar-boeing-jet/"
+    }
+   ]
+  },
+  {
+   "id": "ev-042",
+   "date": "2026-06-30",
+   "title": "Disclosure: $1 billion from crypto, 21,000 stock trades",
+   "summary": "Trump's personal financial disclosure showed more than $1 billion in cryptocurrency income and more than 21,000 stock trades executed on his behalf in 2025. The filing offered an unusually detailed view of how the presidency and the family's wealth intersect.",
+   "category": "Conflicts of interest",
+   "status": "Documented fact",
+   "people": [
+    "Donald Trump"
+   ],
+   "orgs": [
+    "U.S. Office of Government Ethics",
+    "World Liberty Financial"
+   ],
+   "money": "$1,000,000,000+",
+   "tags": [
+    "crypto",
+    "stock trades",
+    "disclosure"
+   ],
+   "sources": [
+    {
+     "publisher": "MS NOW",
+     "url": "https://www.ms.now/news/trump-brings-stock-exchanges-to-white-house-after-financial-disclosures"
+    },
+    {
+     "publisher": "ABC7 New York",
+     "url": "https://abc7ny.com/post/trump-made-1-billion-crypto-financial-disclosure-shows/19424222/"
+    }
+   ]
+  },
+  {
+   "id": "ev-043",
+   "date": "2026-07-13",
+   "title": "Judge: Trump's IRS suit was filed for an 'improper purpose'",
+   "summary": "U.S. District Judge Kathleen Williams ruled that Trump and his lawyers filed the $10 billion IRS suit for an 'improper purpose' and described it as an exercise in self-dealing. The ruling was a rare judicial rebuke of the president's personal litigation strategy.",
+   "category": "Self-dealing",
+   "status": "Court ruling",
+   "people": [
+    "Donald Trump",
+    "Kathleen Williams"
+   ],
+   "orgs": [
+    "Internal Revenue Service",
+    "U.S. Department of Justice"
+   ],
+   "money": null,
+   "tags": [
+    "court ruling",
+    "self-dealing"
+   ],
+   "sources": [
+    {
+     "publisher": "AP News",
+     "url": "https://apnews.com/article/trump-irs-justice-department-61adebe5de8982eb214b30889ad4f251"
+    }
+   ]
+  },
+  {
+   "id": "ev-044",
+   "date": "2026-08-01",
+   "title": "Trump Media sells priority access to Trump's posts",
+   "summary": "Trump Media launched a subscription service giving businesses faster access to Trump's and other officials' posts for fees of up to $100,000 a month. Critics called it 'brazen corruption' and questioned whether selling early access to market-moving posts violated insider-trading rules.",
+   "category": "Conflicts of interest",
+   "status": "Documented fact",
+   "people": [
+    "Donald Trump",
+    "Devin Nunes"
+   ],
+   "orgs": [
+    "Trump Media & Technology Group",
+    "Truth Social"
+   ],
+   "money": "$100,000/month",
+   "tags": [
+    "media",
+    "insider trading",
+    "pay-to-play"
+   ],
+   "sources": [
+    {
+     "publisher": "The Guardian",
+     "url": "https://www.theguardian.com/us-news/2026/aug/01/trump-truth-social-early-access"
+    },
+    {
+     "publisher": "The Guardian",
+     "url": "https://www.theguardian.com/us-news/2026/jul/16/trump-media-truth-social-posts"
+    },
+    {
+     "publisher": "NPR",
+     "url": "https://www.npr.org/2026/08/01/nx-s1-5912219/trump-truth-social-access-insider-trading"
+    }
+   ]
+  },
+  {
+   "id": "ev-045",
+   "date": "2026-09-07",
+   "title": "Lewandowski asked foreign governments to 'hire him on the side'",
+   "summary": "The Wall Street Journal reported that Corey Lewandowski, while effectively running Homeland Security operations, asked Qatar and the UAE to hire him on the side. The report described a blurring of official power and private enrichment.",
+   "category": "Foreign influence",
+   "status": "Allegation",
+   "people": [
+    "Corey Lewandowski"
+   ],
+   "orgs": [
+    "U.S. Department of Homeland Security",
+    "Government of Qatar",
+    "Government of the UAE"
+   ],
+   "money": null,
+   "tags": [
+    "foreign money",
+    "influence",
+    "side deals"
+   ],
+   "sources": [
+    {
+     "publisher": "Wall Street Journal",
+     "url": "https://www.wsj.com/politics/policy/corey-lewandowski-influence-dhs-43d3fe03"
+    }
+   ]
+  },
+  {
+   "id": "ev-046",
+   "date": "2026-09-08",
+   "title": "Trump gave $45,000 cash gifts to aides",
+   "summary": "Financial records showed Trump gave $45,000 cash gifts to aide Natalie Harp and two other close aides, nearly a third of their salaries. The payments could violate a federal law barring supplementation of federal employees' pay.",
+   "category": "Self-dealing",
+   "status": "Documented fact",
+   "people": [
+    "Donald Trump",
+    "Natalie Harp"
+   ],
+   "orgs": [
+    "White House"
+   ],
+   "money": "$45,000",
+   "tags": [
+    "gifts",
+    "staff",
+    "ethics"
+   ],
+   "sources": [
+    {
+     "publisher": "The Washington Post",
+     "url": "https://www.washingtonpost.com/politics/2026/09/08/trump-gave-45000-cash-gifts-natalie-harp-two-other-close-aides/"
+    }
+   ]
+  },
+  {
+   "id": "ev-047",
+   "date": "2026-09-22",
+   "title": "FBI anti-corruption unit shut down amid a Collins probe",
+   "summary": "ProPublica reported that when the administration shut down the FBI's anti-corruption unit in 2025, agents were blocked from pursuing allegations of illegal pay-to-play contributions from a defense contractor to Senator Susan Collins. The story described a probe halted as it reached a powerful ally.",
+   "category": "Retaliation & politicization",
+   "status": "Documented fact",
+   "people": [
+    "Kash Patel",
+    "Susan Collins",
+    "Martin Kao"
+   ],
+   "orgs": [
+    "Federal Bureau of Investigation"
+   ],
+   "money": null,
+   "tags": [
+    "fbi",
+    "pay-to-play",
+    "campaign finance"
+   ],
+   "sources": [
+    {
+     "publisher": "Axios",
+     "url": "https://www.axios.com/2025/10/07/fbi-kash-patel-agents-fired"
+    },
+    {
+     "publisher": "ProPublica",
+     "url": "https://www.propublica.org/article/fbi-susan-collins-navatek-campaign-donations-investigation"
+    },
+    {
+     "publisher": "The New York Times",
+     "url": "https://www.nytimes.com/2026/09/22/us/politics/fbi-susan-collins-donor.html"
+    }
+   ]
+  },
+  {
+   "id": "ev-048",
+   "date": "2026-09-22",
+   "title": "GOP senator seeks probe of Trump Jr.'s foreign deals",
+   "summary": "Republican Senator John Curtis called for the Senate Judiciary Committee to investigate Hunter Biden and Donald Trump Jr. over using family access for private gain, citing Trump Jr.'s wedding reportedly funded by a Russian oligarch, crypto ventures and foreign real-estate deals.",
+   "category": "Foreign influence",
+   "status": "Allegation",
+   "people": [
+    "John Curtis",
+    "Donald Trump Jr.",
+    "Hunter Biden"
+   ],
+   "orgs": [
+    "U.S. Senate Judiciary Committee"
+   ],
+   "money": null,
+   "tags": [
+    "congress",
+    "family business",
+    "foreign money"
+   ],
+   "sources": [
+    {
+     "publisher": "ABC News",
+     "url": "https://abcnews.com/Politics/republican-senator-calls-judiciary-committee-subpoena-donald-trump/story?id=136648436"
+    }
+   ]
+  },
+  {
+   "id": "ev-049",
+   "date": "2026-10-05",
+   "title": "Taxpayer-funded pro-Trump ads",
+   "summary": "After backlash, Trump said a pro-Trump television ad campaign would be paid for by his super PAC rather than the government. The admission followed reporting that taxpayer funds had financed advertising that amounted to political promotion.",
+   "category": "Campaign finance",
+   "status": "Documented fact",
+   "people": [
+    "Donald Trump"
+   ],
+   "orgs": [
+    "MAGA Inc.",
+    "U.S. Department of the Treasury"
+   ],
+   "money": null,
+   "tags": [
+    "campaign finance",
+    "taxpayer funds",
+    "advertising"
+   ],
+   "sources": [
+    {
+     "publisher": "CNBC",
+     "url": "https://www.cnbc.com/amp/2026/10/05/trump-ads-election.html"
+    }
+   ]
+  },
+  {
+   "id": "ev-050",
+   "date": "2026-10-07",
+   "title": "GAO: HHS illegally withheld $78 million",
+   "summary": "The Government Accountability Office found that the Department of Health and Human Services violated the Impoundment Control Act by withholding more than $78 million in fiscal 2025 funds after mass layoffs. The finding was an official rebuke of the administration's spending freeze.",
+   "category": "Oversight & records",
+   "status": "Official finding",
+   "people": [
+    "Robert F. Kennedy Jr."
+   ],
+   "orgs": [
+    "U.S. Department of Health and Human Services",
+    "Government Accountability Office"
+   ],
+   "money": "$78,000,000",
+   "tags": [
+    "impoundment",
+    "gao",
+    "spending"
+   ],
+   "sources": [
+    {
+     "publisher": "The Hill",
+     "url": "https://thehill.com/policy/healthcare/6135023-trump-hhs-ahrq-violations/"
+    }
+   ]
+  },
+  {
+   "id": "ev-051",
+   "date": "2026-10-13",
+   "title": "Supreme Court takes up CREW's DOGE records case",
+   "summary": "The Supreme Court agreed to hear a Citizens for Responsibility and Ethics in Washington lawsuit seeking public records about Elon Musk and the Department of Government Efficiency. The case tests how far presidential advisory bodies can shield their records from transparency law.",
+   "category": "Oversight & records",
+   "status": "Under investigation",
+   "people": [
+    "Elon Musk"
+   ],
+   "orgs": [
+    "CREW",
+    "Department of Government Efficiency",
+    "Supreme Court"
+   ],
+   "money": null,
+   "tags": [
+    "foia",
+    "records",
+    "doge"
+   ],
+   "sources": [
+    {
+     "publisher": "www.pbs.org",
+     "url": "https://www.pbs.org/newshour/politics/supreme-court-sides-with-trump-administration-in-lawsuit-seeking-records-on-elon-musks-doge"
+    }
+   ]
+  },
+  {
+   "id": "ev-052",
+   "date": "2026-10-22",
+   "title": "Book alleges $2 billion in Middle East 'slush funds' for Kushner",
+   "summary": "Journalist Matthew Cole's book alleged that Jared Kushner had access to secret accounts holding more than $2 billion from Middle Eastern leaders for 'off-the-books diplomatic objectives.' Kushner denied the reporting. The allegation revived questions about foreign money and the president's family.",
+   "category": "Foreign influence",
+   "status": "Allegation",
+   "people": [
+    "Jared Kushner",
+    "Donald Trump"
+   ],
+   "orgs": [
+    "White House"
+   ],
+   "money": "$2,000,000,000",
+   "tags": [
+    "foreign money",
+    "kushner",
+    "allegation"
+   ],
+   "sources": [
+    {
+     "publisher": "www.cbsnews.com",
+     "url": "https://www.cbsnews.com/news/jared-kushner-pushes-back-report-hacked-phone-spies-transfer/"
+    }
+   ]
+  },
+  {
+   "id": "ev-053",
+   "date": "2026-11-07",
+   "title": "Republican senator accuses administration of corruption",
+   "summary": "Senator Ron Johnson echoed allegations from a former White House adviser that top Trump aides and political strategists were catering to special interests. The remarks from a Republican ally underscored how corruption complaints had spread inside the party.",
+   "category": "Conflicts of interest",
+   "status": "Allegation",
+   "people": [
+    "Ron Johnson",
+    "Calley Means",
+    "Donald Trump"
+   ],
+   "orgs": [
+    "U.S. Senate"
+   ],
+   "money": null,
+   "tags": [
+    "special interests",
+    "allegation"
+   ],
+   "sources": [
+    {
+     "publisher": "washingtonpost.com",
+     "url": "https://www.washingtonpost.com/politics/2026/11/07/republican-sen-ron-johnson-accuses-trump-administration-corruption/"
+    }
+   ]
+  },
+  {
+   "id": "ev-054",
+   "date": "2026-11-10",
+   "title": "Whistleblowers: construction records being destroyed",
+   "summary": "House Democrats demanded that the Interior Department preserve documents related to Trump's Washington construction projects after whistleblowers alleged key paperwork was being destroyed before Democrats take control of Congress. The allegation raised obstruction-of-oversight concerns.",
+   "category": "Oversight & records",
+   "status": "Allegation",
+   "people": [
+    "Donald Trump"
+   ],
+   "orgs": [
+    "U.S. Department of the Interior",
+    "U.S. House of Representatives"
+   ],
+   "money": null,
+   "tags": [
+    "whistleblower",
+    "records",
+    "oversight"
+   ],
+   "sources": [
+    {
+     "publisher": "CNN",
+     "url": "https://www.cnn.com/2026/11/10/politics/trump-building-investigation-democrats-house-natural-resources"
+    }
+   ]
+  },
+  {
+   "id": "ev-055",
+   "date": "2026-11-20",
+   "title": "Judge blocks Trump's triumphal arch",
+   "summary": "Federal Judge Leonie Brinkema issued a preliminary injunction blocking construction of Trump's proposed triumphal arch, calling it a rush job that lacked proper analysis. The project had proceeded with private funding and minimal review.",
+   "category": "Self-dealing",
+   "status": "Court ruling",
+   "people": [
+    "Donald Trump",
+    "Leonie Brinkema"
+   ],
+   "orgs": [
+    "National Park Service"
+   ],
+   "money": null,
+   "tags": [
+    "arch",
+    "construction",
+    "courts"
+   ],
+   "sources": [
+    {
+     "publisher": "The Guardian",
+     "url": "https://www.theguardian.com/us-news/2026/nov/20/trump-arch-blocked-judge"
+    }
+   ]
+  },
+  {
+   "id": "ev-056",
+   "date": "2026-11-22",
+   "title": "Meme-coin holders dine at Trump's golf club",
+   "summary": "Trump spoke at a dinner for top holders of his meme coin at Trump National Golf Club in Potomac Falls, Virginia. The event repeated the pattern of selling access and association with the president through a family crypto token.",
+   "category": "Conflicts of interest",
+   "status": "Documented fact",
+   "people": [
+    "Donald Trump"
+   ],
+   "orgs": [
+    "Trump Organization",
+    "Trump National Golf Club"
+   ],
+   "money": null,
+   "tags": [
+    "crypto",
+    "access",
+    "meme coin"
+   ],
+   "sources": [
+    {
+     "publisher": "NPR",
+     "url": "https://www.npr.org/2026/11/24/nx-s1-6051604/trump-crypto-corruption-meme-coin-dinner"
+    }
+   ]
+  },
+  {
+   "id": "ev-057",
+   "date": "2026-11-25",
+   "title": "SpaceX gives shares to 'Trump Accounts'",
+   "summary": "SpaceX announced it would give one Class A share to every active Trump Account, with Elon Musk personally matching the contribution. The arrangement tied a federal savings program branded by the president to a company owned by a top adviser.",
+   "category": "Conflicts of interest",
+   "status": "Documented fact",
+   "people": [
+    "Elon Musk",
+    "Donald Trump"
+   ],
+   "orgs": [
+    "SpaceX",
+    "Trump Accounts"
+   ],
+   "money": null,
+   "tags": [
+    "musk",
+    "stock",
+    "conflict"
+   ],
+   "sources": [
+    {
+     "publisher": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/article/spacex-elon-musk-to-give-one-share-each-to-active-trump-accounts-205719872.html"
+    }
+   ]
+  }
+ ]
+}
